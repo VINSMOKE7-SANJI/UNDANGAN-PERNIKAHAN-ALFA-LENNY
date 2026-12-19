@@ -25,7 +25,7 @@ const CONFIG = {
   galleryStepSeconds: 10,
 
   // URL Web App Google Apps Script (lihat google-apps-script/Code.gs & README.md)
-  scriptURL: "https://script.google.com/macros/s/AKfycbxKRWeJDz96k9IuSM_4BFyB2EG4mB3j0hmBnwMqGFvA9nVvTHd67jJ_jI9e-Hd_pXEZrw/exec",
+  scriptURL: "https://www.youtube.com/live/dzolfwJqS-E?si=Z6Ohu9i0zehgW6F_",
 
   // Berapa detik ucapan & papan peringkat diperbarui otomatis.
   rsvpPollSeconds: 15,
